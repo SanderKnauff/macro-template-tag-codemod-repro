@@ -1,0 +1,8 @@
+
+Value: {{this.count}}
+
+{{#if (macroCondition (macroGetOwnConfig "increment-twice"))}}
+  <button {{on "click" (fn this.increment 2)}}>Add 2</button>
+{{else}}
+  <button {{on "click" (fn this.increment 1)}}>Add one </button>
+{{/if}}
